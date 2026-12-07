@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142B40">
+  <meta name="description" content="Data science, machine learning and practical problem-solving">
+  <title>Capstone case study | Data Science Portfolio</title>
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <script src="/assets/js/main.js" defer></script>
+</head>
+<body class="page-projects">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header no-print">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="Home">
+      <span class="brand-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>David Stefelic</strong><small>ARTIFICIAL INTELLIGENCE &amp; MACHINE LEARNING</small></span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/projects/" aria-current="page">Projects</a>
+      <a href="/skills/">Skills</a>
+      <a href="/resume/">Resume</a>
+      <a href="/cover-letter/">Cover letter</a>
+      <a href="/qualifications/">Qualifications</a>
+      <a href="/career-plan/">Career plan</a>
+    </nav>
+  </div>
+</header>
+<main id="main"><section class="page-title"><div class="container"><div class="eyebrow">Featured project - USQ 2026</div><h1>Capstone case study</h1><p>A close look at my work building the UniSQ AI Research Team research website.</p></div></section>
+<section class="page-main"><div class="container"><div class="layout-two-col"><div><section id="capstone" class="project-card project-feature">
+<span class="kicker">Featured case study - 2026 university capstone project</span>
+<h2>UniSQ AI Research Team Website</h2>
+<p><strong>The problem:</strong> A university research team needed a clearer public presentation of its researchers, publications, research areas and performance metrics while preserving access to an existing EEG data system. The website also needed to accept content supplied by independently developed AI applications.</p>
+<p><strong>My contribution:</strong> I led development of the Flask website component, including its database schema, public templates, researcher profiles, authentication, administrator controls, publication lists, metrics and visualisations. I also prepared database and architecture documentation, installation and technical guidance, and user acceptance testing materials.</p>
+<div class="case-section"><h3>Technical challenges and decisions</h3><ul>
+<li><strong>Data integrity:</strong> A publication co-authored by multiple team members needed to count once in organisation wide metrics, while still appearing under each associated researcher.</li>
+<li><strong>Component integration:</strong> The original OpenAlex based workflow and manual approval model changed during development. The site needed to remain compatible with the evolving data sharing contract.</li>
+<li><strong>Administrator and researcher workflows:</strong> Implemented editable biographies, photographs, featured works, account management and configurable visibility of quartile information.</li>
+<li><strong>Separation of responsibilities:</strong> The public Flask website reads stored records, it does not need the language model or Streamlit applications running for ordinary page requests.</li>
+</ul></div>
+<div class="case-section"><h3>What I learned</h3><p>Successful components do not automatically form a successful system. Shared database ownership, agreed interfaces, peer reviewed changes and regression tests should be established early on. The project also showed me that deployment instructions and maintainability are part of the deliverable, not afterthoughts.</p></div>
+<div class="evidence-card">
+    <strong>Supporting Evidence</strong>
+
+    <figure class="evidence-figure">
+        <a href="/assets/evidence/HM-01.png" target="_blank" rel="noopener noreferrer">
+            <img src="/assets/evidence/HM-01.png"
+                alt="AI Research Team website screenshot"
+                style="display: block; width: 100%; max-width: 520px; height: auto;"
+                loading="lazy">
+        </a>
+    </figure>
+</div>
+</section>
+</div></div></div></section>
+</main>
+</body>
+</html>

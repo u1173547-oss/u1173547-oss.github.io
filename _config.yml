@@ -1,0 +1,18 @@
+title: "Data Science Portfolio"
+description: "Data science, AI & machine learning"
+author: "David Stefelic"
+email: "u1173547@umail.usq.edu.au"
+location: "Melbourne, Victoria"
+baseurl: ""
+url: ""
+markdown: kramdown
+permalink: pretty
+plugins: []
+exclude:
+  - README.md
+  - README_THEME_CHANGES.md
+  - design-preview
+  - GEMFILE_NOT_REQUIRED.txt
+  - assets/evidence/README.md
+  - .DS_Store
+  - .gitignore
